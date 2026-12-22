@@ -9,7 +9,6 @@ import java.util.List;
 
 import static algorithm.rule.ThreeWayRuleCandidateGenerator.isSubsetOf;
 
-/** Extracts non-redundant rules according to Definitions 5 and 6. */
 public final class NonRedundantRuleGenerator {
     private NonRedundantRuleGenerator() {
     }
@@ -43,10 +42,6 @@ public final class NonRedundantRuleGenerator {
         return nonRedundantRules;
     }
 
-    /**
-     * Definition 5: source implies target iff source's interval is contained
-     * in target's interval and target.C is contained in source.C.
-     */
     public static boolean implies(
             ThreeWayRuleCandidate source,
             ThreeWayRuleCandidate target
