@@ -7,12 +7,12 @@ import java.util.Scanner;
 
 public class ChooseFile {
     public static String chooseFile(String n) {
-        File folder = new File(n); // 修改为你要扫描的文件夹路径
-        File[] files = folder.listFiles(); // 获取文件夹中的所有文件
-        // 输出文件列表供用户选择
+        File folder = new File(n); 
+        File[] files = folder.listFiles(); 
+        
         System.out.println("文件列表：");
         for (int i = 0; i < Objects.requireNonNull(files).length; i++) {
-            if (files[i].isFile()) { // 判断是否为文件
+            if (files[i].isFile()) { 
                 System.out.println((i + 1) + ". " + files[i].getName());
             }
         }
