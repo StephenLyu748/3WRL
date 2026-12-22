@@ -20,7 +20,6 @@ import java.util.Queue;
 
 import static utils.util.makeSet;
 
-/** Reproduces the four-object Table 2 supplied in the user's screenshot. */
 public final class Table2RuleGenerate_start {
     public static void main(String[] args) throws Exception {
         Context condition = utils.readFile.FileIncomplete.readFile(resolve("SETest"));
