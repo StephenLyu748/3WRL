@@ -241,7 +241,6 @@ def print_rules(rules: List[ThreeWayRule], title: str) -> None:
 # 8 non-redundant rules and their direct parents
 # ============================================================
 
-
 # ------------------------------------------------------------
 # NR 1
 # [{a3,a4,a5}, {a1,a2,a3,a4,a5,a8}] -> {d3}
